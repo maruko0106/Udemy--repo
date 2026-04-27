@@ -1,0 +1,112 @@
+@charset "UTF-8";
+
+html {
+  font-size: 100%;
+}
+
+body {
+  color: #333;
+  font-family: 'メイリオ', 'Meiryo', sans-serif;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+
+iframe {
+  vertical-align: bottom;
+}
+
+li {
+  list-style: none;
+}
+
+:root {
+  --c1: #00A0E9;
+  --c2: #333;
+  --c3: #f5f5f5;
+  --c4:#5E81AC;
+  --c5:#4C566A;
+  --c6:#ECEFF4;
+}
+
+
+.header-top {
+  background-color: var(--header-blue);
+}
+
+
+body {
+    color: var;
+    font-family: 'Noto Sans JP', sans-serif;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.container {
+
+}
+
+.list01 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.item01 a{
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 6px;
+  background-color: var(--c2);
+  color: var(--c6);
+}
+.item01 a::before{
+  content: "# ";
+
+}
+
+.list02 {
+  display: flex;
+  flex-wrap: wrap;
+
+}
+
+.item02 {
+  font-size: 14px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+
+}
+.item02:first-child::before{
+  content: "";
+  width: 20px;
+  height: 20px;
+  background-image: url(home.svg);
+  margin-right: 5px;
+
+}
+.item02:not(:last-child)::after{
+  content: "";
+  width: 20px;
+  height: 20px;
+  background-image: url(syounari.svg);
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin: 0 8px;
+}
+
+
