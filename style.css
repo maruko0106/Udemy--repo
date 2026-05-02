@@ -39,6 +39,8 @@ li {
   --c4:#5E81AC;
   --c5:#4C566A;
   --c6:#ECEFF4;
+  --c7:#D8DEE9;
+  --c8:#F8F8F8;
 }
 
 
@@ -53,60 +55,90 @@ body {
     font-size: 18px;
     line-height: 1.7;
 }
-.container {
-
-}
-
-.list01 {
+.header {
+  margin: 80px 0;
+  width: 90%;
+  max-width: 1200px;
+  margin-inline:auto;
   display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
+  justify-content: space-between;
+  align-items: flex-end;
 
-.item01 a{
-  display: inline-block;
-  padding: 4px 8px;
-  font-size: 16px;
-  font-weight: bold;
-  border-radius: 6px;
-  background-color: var(--c2);
-  color: var(--c6);
-}
-.item01 a::before{
-  content: "# ";
-
-}
-
-.list02 {
+.header-logo {
   display: flex;
-  flex-wrap: wrap;
+  width: 64px;
+  translate: 0 -15px;
+}
+
+.header-list-wrap {
+  display: grid;
+  grid-template-columns: auto auto;
+  gap: 0 40px;
+
 
 }
 
-.item02 {
-  font-size: 14px;
-  font-weight: bold;
+.header-list {
+  grid-column: 1/2;
+  grid-row: 2/3;
   display: flex;
   align-items: center;
-
-}
-.item02:first-child::before{
-  content: "";
-  width: 20px;
-  height: 20px;
-  background-image: url(home.svg);
-  margin-right: 5px;
-
-}
-.item02:not(:last-child)::after{
-  content: "";
-  width: 20px;
-  height: 20px;
-  background-image: url(syounari.svg);
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
-  margin: 0 8px;
+  gap: 32px;
 }
 
+.header-item {
+  font-size: 16px;
+  font-weight: bold;
 
+}
+
+.header-list02 {
+  grid-column: 1/2;
+  grid-row: 1/2;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  justify-content: flex-end;
+}
+
+.header-item02 {
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.header-list03 {
+  grid-column: 2/3;
+  grid-row: 1/3;
+  display: flex;
+  gap: 14px;
+
+}
+
+.header-item03{
+  background-color: red;
+  font-style: 12px;
+  font-weight: bold;
+  color:var(--c3);
+  width: 90px;
+  height: 84px;
+  border-radius: 8px;
+
+}
+.header-item03 img{
+  width: 24px;
+}
+.header-item03--download {
+  background-color: var(--c5);
+}
+
+.header-item03--contact {
+  background-color: var(--c4);
+
+}
+.header-item03 a{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
