@@ -44,101 +44,76 @@ li {
 }
 
 
-.header-top {
-  background-color: var(--header-blue);
-}
-
-
-body {
-    color: var;
-    font-family: 'Noto Sans JP', sans-serif;
-    font-size: 18px;
-    line-height: 1.7;
-}
-.header {
+.footer {
+  background-color: var(--c7);
+  padding-top: 64px;
   margin: 80px 0;
-  width: 90%;
-  max-width: 1200px;
-  margin-inline:auto;
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-end;
 
-.header-logo {
-  display: flex;
+}
+
+.footer-inner {
+  max-width: 760px;
+  margin-inline: auto;
+}
+
+.footer-logo {
   width: 64px;
-  translate: 0 -15px;
-}
-
-.header-list-wrap {
-  display: grid;
-  grid-template-columns: auto auto;
-  gap: 0 40px;
-
-
-}
-
-.header-list {
-  grid-column: 1/2;
-  grid-row: 2/3;
+  margin-inline: auto;
   display: flex;
-  align-items: center;
-  gap: 32px;
 }
 
-.header-item {
+.footer-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  max-width: 580px;
+  margin-inline:auto ;
+  margin-top: 40px;
+  gap: 12px 0;
+
+}
+
+.footer-item {
   font-size: 16px;
   font-weight: bold;
-
-}
-
-.header-list02 {
-  grid-column: 1/2;
-  grid-row: 1/2;
   display: flex;
-  align-items: center;
-  gap: 32px;
-  justify-content: flex-end;
 }
 
-.header-item02 {
-  font-size: 15px;
+.footer-item:not(:last-child)::after{
+  content: "/";
+  margin: 0 12px;
+}
+.footer-sns {
+  margin-top: 24px;
+  }
+
+.footer-sns-title {
   font-weight: bold;
+  line-height: 1.6;
+  text-align: center;
 }
 
-.header-list03 {
-  grid-column: 2/3;
-  grid-row: 1/3;
+.footer-sns-list{
   display: flex;
-  gap: 14px;
-
-}
-
-.header-item03{
-  background-color: red;
-  font-style: 12px;
-  font-weight: bold;
-  color:var(--c3);
-  width: 90px;
-  height: 84px;
-  border-radius: 8px;
-
-}
-.header-item03 img{
-  width: 24px;
-}
-.header-item03--download {
-  background-color: var(--c5);
-}
-
-.header-item03--contact {
-  background-color: var(--c4);
-
-}
-.header-item03 a{
-  display: flex;
-  flex-direction: column;
   justify-content: center;
-  align-items: center;
-  height: 100%;
+  gap: 8px;
+  margin-top: 8px;
+} 
+
+.footer-sns-item {
+  width: 40px;
+
 }
+
+.footer-copyright {
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1.6;
+  opacity: 0.5;
+  text-align: center;
+  display: block;
+  padding: 24px 0;
+  border-top:1px solid var(--c5) ;
+  margin-top: 40px;
+}
+
